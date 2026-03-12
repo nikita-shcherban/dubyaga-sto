@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>DVS</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="bg-header"></div>
+      <div class="container">
+        <button type="button" class="menu-btn"></button>
+        <address class="site-address">
+          <p class="address-info">Контакти:</p>
+          <ul class="address-list">
+            <li class="address-item">
+              <a href="tel:+38011111111" class="link">+380 (11) 111-11-11</a>
+            </li>
+            <li class="address-item">
+              <a href="mailto:sto@master.dvs" class="link"> sto@master.dvs </a>
+            </li>
+            <li class="address-item">
+              <p class="fact-address">м. Запоріжжя, вул. Козака Бабури</p>
+            </li>
+          </ul>
+        </address>
+        <nav class="site-nav">
+          <a href="#" class="logo">
+            <img src="" alt="" />
+          </a>
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="" class="link">Про нас</a>
+            </li>
+            <li class="nav-item">
+              <a href="services.html" class="link">Послуги</a>
+            </li>
+          </ul>
+          <button type="button" class="call-btn" id="openCallback">
+            Замовити дзвінок
+          </button>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero-section section">
+        <h1 class="hero-title">
+          Автомайстерня Віктора. Професійно, вчасно, легко
+        </h1>
+      </section>
+      <section class="services section">
+        <div class="container">
+          <h2 class="title-section">Послуги для вас</h2>
+          <ul class="services-list">
+            <li class="services-item">
+              <p class="services-p">Діагностика</p>
+            </li>
+            <li class="services-item">
+              <p class="services-p">Ремонт</p>
+            </li>
+            <li class="services-item">
+              <p class="services-p">Заміна</p>
+            </li>
+            <li class="services-item">
+              <p class="services-p">Заправка та ремонт кондиціонера</p>
+            </li>
+            <li class="services-item">
+              <p class="services-p">Ремонт будь-якої КПП</p>
+            </li>
+            <li class="services-item">
+              <p class="services-p">Ремонт ходової</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section></section>
+    </main>
+    <footer class="footer"></footer>
+
+    <div class="callback-overlay" id="windowOverlay">
+      <div class="callback" id="windowCallback">
+        <button type="button" class="callback-close" id="closeCallback">
+          <svg class="close-btn" width="10" height="10">
+            <use href="./images/icons.svg#close"></use>
+          </svg>
+        </button>
+        <p class="callback-title">Напишіть свої дані і ми вам передзвонимо!</p>
+        <form name="callback-form" class="callback-form">
+          <label class="label-form" for="name">Ваше ім'я</label>
+          <input
+            class="input-form"
+            type="text"
+            name="name"
+            id="name"
+            placeholder="Наприклад, Микола (Обов'язково)"
+            required
+          />
+          <label class="label-form" for="telNumber">Ваш номер телефону</label>
+          <input
+            class="input-form"
+            type="tel"
+            name="telNumber"
+            id="telNumber"
+            placeholder="Контактний номер телефону (Обов'язково)"
+            required
+          />
+          <label class="label-form" for="question">Питання</label>
+          <textarea
+            class="input-form textarea-form"
+            type="text"
+            name="question"
+            id="question"
+            placeholder="Коротко напишіть ваше питання. (Не обов'язково)"
+            required
+          ></textarea>
+          <button type="submit" class="callback-btn">Відправити</button>
+        </form>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
